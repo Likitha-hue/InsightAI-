@@ -1,0 +1,13 @@
+{
+    "buildCommand": "cd frontend && npm install && npm run build",
+    "outputDirectory": "frontend/dist",
+    "devCommand": "npm run dev",
+    "env": {
+        "VITE_API_URL": "@insightai_api_url"
+    },
+    "functions": {
+        "backend/server.js": {
+            "runtime": "nodejs18.x"
+        }
+    }
+}

@@ -1,0 +1,32 @@
+{
+    "name": "insightai-dashboard",
+    "version": "1.0.0",
+    "description": "A modern web application for generating business intelligence dashboards using natural language queries",
+    "private": true,
+    "workspaces": [
+        "backend",
+        "frontend"
+    ],
+    "scripts": {
+        "setup": "npm install --workspaces",
+        "dev": "concurrently \"npm --workspace backend start\" \"npm --workspace frontend run dev\"",
+        "backend": "npm --workspace backend start",
+        "frontend": "npm --workspace frontend run dev",
+        "build": "npm --workspace frontend run build"
+    },
+    "devDependencies": {
+        "concurrently": "^7.0.0"
+    },
+    "keywords": [
+        "dashboard",
+        "business-intelligence",
+        "natural-language",
+        "react",
+        "node",
+        "express",
+        "sqlite",
+        "recharts"
+    ],
+    "author": "InsightAI Team",
+    "license": "MIT"
+}
